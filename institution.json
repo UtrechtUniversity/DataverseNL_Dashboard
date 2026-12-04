@@ -12,8 +12,8 @@
   "logo": "assets/uu-logo.png",
   "colours": {
     "_help": "primary: headings, links, main chart colour. accent: second chart colour and highlights. Hex codes.",
-    "primary": "#FFCD00",
-    "accent": "#000000"
+    "primary": "#001c3d",
+    "accent": "#e84e10"
   },
 
   "default_language": "en",
