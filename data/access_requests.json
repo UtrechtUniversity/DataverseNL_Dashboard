@@ -1,0 +1,640 @@
+{
+ "files": {
+  "10410": {
+   "dataset": "Pedlars and the dissemination of the printed word",
+   "dataset_id": "10409",
+   "dataset_pid": "doi:10.34894/NLREYI",
+   "first_observed": "2026-12-08",
+   "last_observed": "2026-12-08",
+   "unit": "GW"
+  },
+  "10556": {
+   "dataset": "Grevelingen data",
+   "dataset_id": "10555",
+   "dataset_pid": "doi:10.34894/TQVCH8",
+   "first_observed": "2026-12-08",
+   "last_observed": "2026-12-08",
+   "unit": "GEO"
+  },
+  "10557": {
+   "dataset": "Grevelingen data",
+   "dataset_id": "10555",
+   "dataset_pid": "doi:10.34894/TQVCH8",
+   "first_observed": "2026-12-08",
+   "last_observed": "2026-12-08",
+   "unit": "GEO"
+  },
+  "1409": {
+   "dataset": "Dataset_Commons",
+   "dataset_id": "614",
+   "dataset_pid": "doi:10.34894/JESW3L",
+   "first_observed": null,
+   "last_observed": null,
+   "unit": "GW"
+  },
+  "1410": {
+   "dataset": "Dataset_Commons",
+   "dataset_id": "614",
+   "dataset_pid": "doi:10.34894/JESW3L",
+   "first_observed": null,
+   "last_observed": null,
+   "unit": "GW"
+  },
+  "1411": {
+   "dataset": "Dataset_Commons",
+   "dataset_id": "614",
+   "dataset_pid": "doi:10.34894/JESW3L",
+   "first_observed": null,
+   "last_observed": null,
+   "unit": "GW"
+  },
+  "236425": {
+   "dataset": "Re\u2010viewing performance: Showing eye\u2010tracking data as feedback to improve performance monitoring in a complex visual task",
+   "dataset_id": "236422",
+   "dataset_pid": "doi:10.34894/9KCFB6",
+   "first_observed": "2026-12-08",
+   "last_observed": "2026-12-08",
+   "unit": "FSW"
+  },
+  "236427": {
+   "dataset": "Re\u2010viewing performance: Showing eye\u2010tracking data as feedback to improve performance monitoring in a complex visual task",
+   "dataset_id": "236422",
+   "dataset_pid": "doi:10.34894/9KCFB6",
+   "first_observed": "2026-12-08",
+   "last_observed": "2026-12-08",
+   "unit": "FSW"
+  },
+  "2426": {
+   "dataset": "A sniff of happiness",
+   "dataset_id": "494",
+   "dataset_pid": "doi:10.34894/QYKM2P",
+   "first_observed": "2026-12-08",
+   "last_observed": "2026-12-08",
+   "unit": "FSW"
+  },
+  "2434": {
+   "dataset": "A sniff of happiness",
+   "dataset_id": "494",
+   "dataset_pid": "doi:10.34894/QYKM2P",
+   "first_observed": "2026-12-08",
+   "last_observed": "2026-12-08",
+   "unit": "FSW"
+  },
+  "2435": {
+   "dataset": "A sniff of happiness",
+   "dataset_id": "494",
+   "dataset_pid": "doi:10.34894/QYKM2P",
+   "first_observed": "2026-12-08",
+   "last_observed": "2026-12-08",
+   "unit": "FSW"
+  },
+  "320108": {
+   "dataset": "Antonio Magliabechi's chronologic letter inventory: Letter and person metadata from Garfagnini's edition curated by the SKILLNET project",
+   "dataset_id": "320107",
+   "dataset_pid": "doi:10.34894/GTV2RN",
+   "first_observed": "2026-12-08",
+   "last_observed": "2026-12-08",
+   "unit": "GW"
+  },
+  "357042": {
+   "dataset": "Recruiting Talent through Entrepreneurs' Social Vision Communication",
+   "dataset_id": "357035",
+   "dataset_pid": "doi:10.34894/ILDZ9Q",
+   "first_observed": "2026-12-08",
+   "last_observed": "2026-12-08",
+   "unit": "REBO"
+  },
+  "362083": {
+   "dataset": "Mental Models of the Protein Shift: Consumers\u2019 Perceptions of the Transition",
+   "dataset_id": "297876",
+   "dataset_pid": "doi:10.34894/H1QRP6",
+   "first_observed": "2026-12-08",
+   "last_observed": "2026-12-08",
+   "unit": "FSW"
+  },
+  "383752": {
+   "dataset": "Parish and County level demographic data from Iceland during the Lakag\u00edgar eruption 1783",
+   "dataset_id": "383748",
+   "dataset_pid": "doi:10.34894/9YT5BK",
+   "first_observed": "2026-12-08",
+   "last_observed": "2026-12-08",
+   "unit": "BETA"
+  },
+  "385737": {
+   "dataset": "The classroom social environment in mixed secondary school classes: The role of ethnic classroom composition and classmates\u2019 explicitly and implicitly measured ethnic attitudes",
+   "dataset_id": "385586",
+   "dataset_pid": "doi:10.34894/OEPNXV",
+   "first_observed": "2026-12-08",
+   "last_observed": "2026-12-08",
+   "unit": "FSW"
+  },
+  "40634": {
+   "dataset": "Effects of Self-Regulated Learning Prompts In a Flipped History Classroom -Supplementary material",
+   "dataset_id": "40315",
+   "dataset_pid": "doi:10.34894/C5SRAZ",
+   "first_observed": "2026-12-08",
+   "last_observed": "2026-12-08",
+   "unit": "FSW"
+  },
+  "40668": {
+   "dataset": "Effects of Self-Regulated Learning Prompts In a Flipped History Classroom -Supplementary material",
+   "dataset_id": "40315",
+   "dataset_pid": "doi:10.34894/C5SRAZ",
+   "first_observed": "2026-12-08",
+   "last_observed": "2026-12-08",
+   "unit": "FSW"
+  },
+  "40687": {
+   "dataset": "Effects of Self-Regulated Learning Prompts In a Flipped History Classroom -Supplementary material",
+   "dataset_id": "40315",
+   "dataset_pid": "doi:10.34894/C5SRAZ",
+   "first_observed": "2026-12-08",
+   "last_observed": "2026-12-08",
+   "unit": "FSW"
+  },
+  "40691": {
+   "dataset": "Self-Regulated Learning Support in Flipped Learning Videos Enhances Learning Outcomes -Supplementary material",
+   "dataset_id": "40366",
+   "dataset_pid": "doi:10.34894/YIOF09",
+   "first_observed": "2026-12-08",
+   "last_observed": "2026-12-08",
+   "unit": "FSW"
+  },
+  "40701": {
+   "dataset": "Self-Regulated Learning Support in Flipped Learning Videos Enhances Learning Outcomes -Supplementary material",
+   "dataset_id": "40366",
+   "dataset_pid": "doi:10.34894/YIOF09",
+   "first_observed": "2026-12-08",
+   "last_observed": "2026-12-08",
+   "unit": "FSW"
+  },
+  "40705": {
+   "dataset": "Self-Regulated Learning Support in Flipped Learning Videos Enhances Learning Outcomes -Supplementary material",
+   "dataset_id": "40366",
+   "dataset_pid": "doi:10.34894/YIOF09",
+   "first_observed": "2026-12-08",
+   "last_observed": "2026-12-08",
+   "unit": "FSW"
+  },
+  "40717": {
+   "dataset": "Self-Regulated Learning Support in Flipped Learning Videos Enhances Learning Outcomes -Supplementary material",
+   "dataset_id": "40366",
+   "dataset_pid": "doi:10.34894/YIOF09",
+   "first_observed": "2026-12-08",
+   "last_observed": "2026-12-08",
+   "unit": "FSW"
+  },
+  "40731": {
+   "dataset": "Self-Regulated Learning Support in Flipped Learning Videos Enhances Learning Outcomes -Supplementary material",
+   "dataset_id": "40366",
+   "dataset_pid": "doi:10.34894/YIOF09",
+   "first_observed": "2026-12-08",
+   "last_observed": "2026-12-08",
+   "unit": "FSW"
+  },
+  "40755": {
+   "dataset": "Secondary Students\u2019 Online Self-Regulated Learning During Flipped Learning: A Latent Profile Analysis -Supplementary material",
+   "dataset_id": "40534",
+   "dataset_pid": "doi:10.34894/WRUQOG",
+   "first_observed": "2026-12-08",
+   "last_observed": "2026-12-08",
+   "unit": "FSW"
+  },
+  "40775": {
+   "dataset": "Secondary Students\u2019 Online Self-Regulated Learning During Flipped Learning: A Latent Profile Analysis -Supplementary material",
+   "dataset_id": "40534",
+   "dataset_pid": "doi:10.34894/WRUQOG",
+   "first_observed": "2026-12-08",
+   "last_observed": "2026-12-08",
+   "unit": "FSW"
+  },
+  "40796": {
+   "dataset": "Secondary Students\u2019 Online Self-Regulated Learning During Flipped Learning: A Latent Profile Analysis -Supplementary material",
+   "dataset_id": "40534",
+   "dataset_pid": "doi:10.34894/WRUQOG",
+   "first_observed": "2026-12-08",
+   "last_observed": "2026-12-08",
+   "unit": "FSW"
+  },
+  "40801": {
+   "dataset": "Secondary Students\u2019 Online Self-Regulated Learning During Flipped Learning: A Latent Profile Analysis -Supplementary material",
+   "dataset_id": "40534",
+   "dataset_pid": "doi:10.34894/WRUQOG",
+   "first_observed": "2026-12-08",
+   "last_observed": "2026-12-08",
+   "unit": "FSW"
+  },
+  "40804": {
+   "dataset": "Secondary Students\u2019 Online Self-Regulated Learning During Flipped Learning: A Latent Profile Analysis -Supplementary material",
+   "dataset_id": "40534",
+   "dataset_pid": "doi:10.34894/WRUQOG",
+   "first_observed": "2026-12-08",
+   "last_observed": "2026-12-08",
+   "unit": "FSW"
+  },
+  "40808": {
+   "dataset": "Secondary Students\u2019 Online Self-Regulated Learning During Flipped Learning: A Latent Profile Analysis -Supplementary material",
+   "dataset_id": "40534",
+   "dataset_pid": "doi:10.34894/WRUQOG",
+   "first_observed": "2026-12-08",
+   "last_observed": "2026-12-08",
+   "unit": "FSW"
+  },
+  "40811": {
+   "dataset": "Secondary Students\u2019 Online Self-Regulated Learning During Flipped Learning: A Latent Profile Analysis -Supplementary material",
+   "dataset_id": "40534",
+   "dataset_pid": "doi:10.34894/WRUQOG",
+   "first_observed": "2026-12-08",
+   "last_observed": "2026-12-08",
+   "unit": "FSW"
+  },
+  "482917": {
+   "dataset": "Replication Data for: Reactions to Social Videos in Long-tailed Macaques",
+   "dataset_id": "482913",
+   "dataset_pid": "doi:10.34894/P6GVXO",
+   "first_observed": "2026-12-08",
+   "last_observed": "2026-12-08",
+   "unit": "BETA"
+  },
+  "482920": {
+   "dataset": "Replication Data for: Reactions to Social Videos in Long-tailed Macaques",
+   "dataset_id": "482913",
+   "dataset_pid": "doi:10.34894/P6GVXO",
+   "first_observed": "2026-12-08",
+   "last_observed": "2026-12-08",
+   "unit": "BETA"
+  },
+  "5760": {
+   "dataset": "Journeymen's Boxes",
+   "dataset_id": "5759",
+   "dataset_pid": "doi:10.34894/JJMSPX",
+   "first_observed": "2026-12-08",
+   "last_observed": "2026-12-08",
+   "unit": "GW"
+  },
+  "5761": {
+   "dataset": "Database on beguinages in Low Countries, Northern France and part of Germany",
+   "dataset_id": "5758",
+   "dataset_pid": "doi:10.34894/HBMUKO",
+   "first_observed": "2026-12-08",
+   "last_observed": "2026-12-08",
+   "unit": "GW"
+  },
+  "5762": {
+   "dataset": "Database on beguinages in Low Countries, Northern France and part of Germany",
+   "dataset_id": "5758",
+   "dataset_pid": "doi:10.34894/HBMUKO",
+   "first_observed": "2026-12-08",
+   "last_observed": "2026-12-08",
+   "unit": "GW"
+  },
+  "638838": {
+   "dataset": "Providing access to novel personalised medicines in the Netherlands. Is pharmacy compounding the solution?",
+   "dataset_id": "616783",
+   "dataset_pid": "doi:10.34894/FGU82Z",
+   "first_observed": "2026-12-08",
+   "last_observed": "2026-12-08",
+   "unit": "BETA"
+  },
+  "638839": {
+   "dataset": "Providing access to novel personalised medicines in the Netherlands. Is pharmacy compounding the solution?",
+   "dataset_id": "616783",
+   "dataset_pid": "doi:10.34894/FGU82Z",
+   "first_observed": "2026-12-08",
+   "last_observed": "2026-12-08",
+   "unit": "BETA"
+  },
+  "638840": {
+   "dataset": "Providing access to novel personalised medicines in the Netherlands. Is pharmacy compounding the solution?",
+   "dataset_id": "616783",
+   "dataset_pid": "doi:10.34894/FGU82Z",
+   "first_observed": "2026-12-08",
+   "last_observed": "2026-12-08",
+   "unit": "BETA"
+  },
+  "638841": {
+   "dataset": "Providing access to novel personalised medicines in the Netherlands. Is pharmacy compounding the solution?",
+   "dataset_id": "616783",
+   "dataset_pid": "doi:10.34894/FGU82Z",
+   "first_observed": "2026-12-08",
+   "last_observed": "2026-12-08",
+   "unit": "BETA"
+  },
+  "638842": {
+   "dataset": "Providing access to novel personalised medicines in the Netherlands. Is pharmacy compounding the solution?",
+   "dataset_id": "616783",
+   "dataset_pid": "doi:10.34894/FGU82Z",
+   "first_observed": "2026-12-08",
+   "last_observed": "2026-12-08",
+   "unit": "BETA"
+  },
+  "638843": {
+   "dataset": "Providing access to novel personalised medicines in the Netherlands. Is pharmacy compounding the solution?",
+   "dataset_id": "616783",
+   "dataset_pid": "doi:10.34894/FGU82Z",
+   "first_observed": "2026-12-08",
+   "last_observed": "2026-12-08",
+   "unit": "BETA"
+  },
+  "638844": {
+   "dataset": "Providing access to novel personalised medicines in the Netherlands. Is pharmacy compounding the solution?",
+   "dataset_id": "616783",
+   "dataset_pid": "doi:10.34894/FGU82Z",
+   "first_observed": "2026-12-08",
+   "last_observed": "2026-12-08",
+   "unit": "BETA"
+  },
+  "638845": {
+   "dataset": "Providing access to novel personalised medicines in the Netherlands. Is pharmacy compounding the solution?",
+   "dataset_id": "616783",
+   "dataset_pid": "doi:10.34894/FGU82Z",
+   "first_observed": "2026-12-08",
+   "last_observed": "2026-12-08",
+   "unit": "BETA"
+  },
+  "638846": {
+   "dataset": "Providing access to novel personalised medicines in the Netherlands. Is pharmacy compounding the solution?",
+   "dataset_id": "616783",
+   "dataset_pid": "doi:10.34894/FGU82Z",
+   "first_observed": "2026-12-08",
+   "last_observed": "2026-12-08",
+   "unit": "BETA"
+  },
+  "638847": {
+   "dataset": "Providing access to novel personalised medicines in the Netherlands. Is pharmacy compounding the solution?",
+   "dataset_id": "616783",
+   "dataset_pid": "doi:10.34894/FGU82Z",
+   "first_observed": "2026-12-08",
+   "last_observed": "2026-12-08",
+   "unit": "BETA"
+  },
+  "638848": {
+   "dataset": "Providing access to novel personalised medicines in the Netherlands. Is pharmacy compounding the solution?",
+   "dataset_id": "616783",
+   "dataset_pid": "doi:10.34894/FGU82Z",
+   "first_observed": "2026-12-08",
+   "last_observed": "2026-12-08",
+   "unit": "BETA"
+  },
+  "638849": {
+   "dataset": "Providing access to novel personalised medicines in the Netherlands. Is pharmacy compounding the solution?",
+   "dataset_id": "616783",
+   "dataset_pid": "doi:10.34894/FGU82Z",
+   "first_observed": "2026-12-08",
+   "last_observed": "2026-12-08",
+   "unit": "BETA"
+  },
+  "638850": {
+   "dataset": "Providing access to novel personalised medicines in the Netherlands. Is pharmacy compounding the solution?",
+   "dataset_id": "616783",
+   "dataset_pid": "doi:10.34894/FGU82Z",
+   "first_observed": "2026-12-08",
+   "last_observed": "2026-12-08",
+   "unit": "BETA"
+  },
+  "638851": {
+   "dataset": "Providing access to novel personalised medicines in the Netherlands. Is pharmacy compounding the solution?",
+   "dataset_id": "616783",
+   "dataset_pid": "doi:10.34894/FGU82Z",
+   "first_observed": "2026-12-08",
+   "last_observed": "2026-12-08",
+   "unit": "BETA"
+  },
+  "638852": {
+   "dataset": "Providing access to novel personalised medicines in the Netherlands. Is pharmacy compounding the solution?",
+   "dataset_id": "616783",
+   "dataset_pid": "doi:10.34894/FGU82Z",
+   "first_observed": "2026-12-08",
+   "last_observed": "2026-12-08",
+   "unit": "BETA"
+  },
+  "638853": {
+   "dataset": "Providing access to novel personalised medicines in the Netherlands. Is pharmacy compounding the solution?",
+   "dataset_id": "616783",
+   "dataset_pid": "doi:10.34894/FGU82Z",
+   "first_observed": "2026-12-08",
+   "last_observed": "2026-12-08",
+   "unit": "BETA"
+  },
+  "638854": {
+   "dataset": "Providing access to novel personalised medicines in the Netherlands. Is pharmacy compounding the solution?",
+   "dataset_id": "616783",
+   "dataset_pid": "doi:10.34894/FGU82Z",
+   "first_observed": "2026-12-08",
+   "last_observed": "2026-12-08",
+   "unit": "BETA"
+  },
+  "638855": {
+   "dataset": "Providing access to novel personalised medicines in the Netherlands. Is pharmacy compounding the solution?",
+   "dataset_id": "616783",
+   "dataset_pid": "doi:10.34894/FGU82Z",
+   "first_observed": "2026-12-08",
+   "last_observed": "2026-12-08",
+   "unit": "BETA"
+  },
+  "655873": {
+   "dataset": "The diversity teaching beliefs scale: Addressing cultural diversity, communalities between cultures, and the national culture in the classroom",
+   "dataset_id": "607612",
+   "dataset_pid": "doi:10.34894/SBDNGH",
+   "first_observed": null,
+   "last_observed": null,
+   "unit": "FSW"
+  },
+  "655876": {
+   "dataset": "The diversity teaching beliefs scale: Addressing cultural diversity, communalities between cultures, and the national culture in the classroom",
+   "dataset_id": "607612",
+   "dataset_pid": "doi:10.34894/SBDNGH",
+   "first_observed": null,
+   "last_observed": null,
+   "unit": "FSW"
+  },
+  "655878": {
+   "dataset": "The diversity teaching beliefs scale: Addressing cultural diversity, communalities between cultures, and the national culture in the classroom",
+   "dataset_id": "607612",
+   "dataset_pid": "doi:10.34894/SBDNGH",
+   "first_observed": null,
+   "last_observed": null,
+   "unit": "FSW"
+  },
+  "655884": {
+   "dataset": "The diversity teaching beliefs scale: Addressing cultural diversity, communalities between cultures, and the national culture in the classroom",
+   "dataset_id": "607612",
+   "dataset_pid": "doi:10.34894/SBDNGH",
+   "first_observed": null,
+   "last_observed": null,
+   "unit": "FSW"
+  },
+  "655888": {
+   "dataset": "The diversity teaching beliefs scale: Addressing cultural diversity, communalities between cultures, and the national culture in the classroom",
+   "dataset_id": "607612",
+   "dataset_pid": "doi:10.34894/SBDNGH",
+   "first_observed": null,
+   "last_observed": null,
+   "unit": "FSW"
+  },
+  "655889": {
+   "dataset": "The diversity teaching beliefs scale: Addressing cultural diversity, communalities between cultures, and the national culture in the classroom",
+   "dataset_id": "607612",
+   "dataset_pid": "doi:10.34894/SBDNGH",
+   "first_observed": null,
+   "last_observed": null,
+   "unit": "FSW"
+  },
+  "655892": {
+   "dataset": "The diversity teaching beliefs scale: Addressing cultural diversity, communalities between cultures, and the national culture in the classroom",
+   "dataset_id": "607612",
+   "dataset_pid": "doi:10.34894/SBDNGH",
+   "first_observed": null,
+   "last_observed": null,
+   "unit": "FSW"
+  },
+  "655893": {
+   "dataset": "The diversity teaching beliefs scale: Addressing cultural diversity, communalities between cultures, and the national culture in the classroom",
+   "dataset_id": "607612",
+   "dataset_pid": "doi:10.34894/SBDNGH",
+   "first_observed": null,
+   "last_observed": null,
+   "unit": "FSW"
+  },
+  "655899": {
+   "dataset": "The diversity teaching beliefs scale: Addressing cultural diversity, communalities between cultures, and the national culture in the classroom",
+   "dataset_id": "607612",
+   "dataset_pid": "doi:10.34894/SBDNGH",
+   "first_observed": null,
+   "last_observed": null,
+   "unit": "FSW"
+  },
+  "655904": {
+   "dataset": "The diversity teaching beliefs scale: Addressing cultural diversity, communalities between cultures, and the national culture in the classroom",
+   "dataset_id": "607612",
+   "dataset_pid": "doi:10.34894/SBDNGH",
+   "first_observed": null,
+   "last_observed": null,
+   "unit": "FSW"
+  },
+  "662661": {
+   "dataset": "More conflict and less closeness: The mediating role of dyadic interactions in explaining lower teacher-student relationship quality for low SES and ethnic minority students",
+   "dataset_id": "662654",
+   "dataset_pid": "doi:10.34894/WHZEDC",
+   "first_observed": null,
+   "last_observed": null,
+   "unit": "FSW"
+  },
+  "663185": {
+   "dataset": "Conflicting Effects of Compatible Teacher Diversity Beliefs on Primary School Students\u2019 Diversity Attitudes",
+   "dataset_id": "663182",
+   "dataset_pid": "doi:10.34894/LAWN1F",
+   "first_observed": null,
+   "last_observed": null,
+   "unit": "FSW"
+  },
+  "663189": {
+   "dataset": "Conflicting Effects of Compatible Teacher Diversity Beliefs on Primary School Students\u2019 Diversity Attitudes",
+   "dataset_id": "663182",
+   "dataset_pid": "doi:10.34894/LAWN1F",
+   "first_observed": null,
+   "last_observed": null,
+   "unit": "FSW"
+  },
+  "673708": {
+   "dataset": "Dataset: Dutch Secondary Vocational School Data (2022-2023)",
+   "dataset_id": "662889",
+   "dataset_pid": "doi:10.34894/3QGVQ3",
+   "first_observed": null,
+   "last_observed": null,
+   "unit": "FSW"
+  },
+  "691824": {
+   "dataset": "Data of a systematic review on the preference for and change to working more hours",
+   "dataset_id": "691718",
+   "dataset_pid": "doi:10.34894/RXN522",
+   "first_observed": "2026-12-08",
+   "last_observed": "2026-12-08",
+   "unit": "FSW"
+  },
+  "691825": {
+   "dataset": "Data of a systematic review on the preference for and change to working more hours",
+   "dataset_id": "691718",
+   "dataset_pid": "doi:10.34894/RXN522",
+   "first_observed": "2026-12-08",
+   "last_observed": "2026-12-08",
+   "unit": "FSW"
+  },
+  "692202": {
+   "dataset": "Dataset: Social Networks And Perceptions in Schools (SNAPS)",
+   "dataset_id": "656569",
+   "dataset_pid": "doi:10.34894/4HQ3LA",
+   "first_observed": null,
+   "last_observed": null,
+   "unit": "FSW"
+  },
+  "692203": {
+   "dataset": "Dataset: Social Networks And Perceptions in Schools (SNAPS)",
+   "dataset_id": "656569",
+   "dataset_pid": "doi:10.34894/4HQ3LA",
+   "first_observed": null,
+   "last_observed": null,
+   "unit": "FSW"
+  },
+  "692205": {
+   "dataset": "Dataset: Social Networks And Perceptions in Schools (SNAPS)",
+   "dataset_id": "656569",
+   "dataset_pid": "doi:10.34894/4HQ3LA",
+   "first_observed": null,
+   "last_observed": null,
+   "unit": "FSW"
+  },
+  "841": {
+   "dataset": "Cramwinckeletal_JESP2013",
+   "dataset_id": "4133",
+   "dataset_pid": "doi:10.34894/4FUM3P",
+   "first_observed": "2026-12-08",
+   "last_observed": "2026-12-08",
+   "unit": "FSW"
+  },
+  "842": {
+   "dataset": "Cramwinckeletal_JESP2013",
+   "dataset_id": "4133",
+   "dataset_pid": "doi:10.34894/4FUM3P",
+   "first_observed": "2026-12-08",
+   "last_observed": "2026-12-08",
+   "unit": "FSW"
+  },
+  "843": {
+   "dataset": "Cramwinckeletal_JESP2013",
+   "dataset_id": "4133",
+   "dataset_pid": "doi:10.34894/4FUM3P",
+   "first_observed": "2026-12-08",
+   "last_observed": "2026-12-08",
+   "unit": "FSW"
+  }
+ },
+ "forbidden": {
+  "1409": "2026-12-08",
+  "1410": "2026-12-08",
+  "1411": "2026-12-08",
+  "655873": "2026-12-08",
+  "655876": "2026-12-08",
+  "655878": "2026-12-08",
+  "655884": "2026-12-08",
+  "655888": "2026-12-08",
+  "655889": "2026-12-08",
+  "655892": "2026-12-08",
+  "655893": "2026-12-08",
+  "655899": "2026-12-08",
+  "655904": "2026-12-08",
+  "662661": "2026-12-08",
+  "663185": "2026-12-08",
+  "663189": "2026-12-08",
+  "673708": "2026-12-08",
+  "692202": "2026-12-08",
+  "692203": "2026-12-08",
+  "692205": "2026-12-08"
+ },
+ "requests": {},
+ "runs": [
+  "2026-12-08"
+ ],
+ "started": "2026-12-08",
+ "version": 1
+}
