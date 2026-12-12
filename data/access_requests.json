@@ -5,7 +5,7 @@
    "dataset_id": "10409",
    "dataset_pid": "doi:10.34894/NLREYI",
    "first_observed": "2026-12-08",
-   "last_observed": "2026-12-11",
+   "last_observed": "2026-12-12",
    "unit": "GW"
   },
   "10556": {
@@ -13,7 +13,7 @@
    "dataset_id": "10555",
    "dataset_pid": "doi:10.34894/TQVCH8",
    "first_observed": "2026-12-08",
-   "last_observed": "2026-12-11",
+   "last_observed": "2026-12-12",
    "unit": "GEO"
   },
   "10557": {
@@ -21,7 +21,7 @@
    "dataset_id": "10555",
    "dataset_pid": "doi:10.34894/TQVCH8",
    "first_observed": "2026-12-08",
-   "last_observed": "2026-12-11",
+   "last_observed": "2026-12-12",
    "unit": "GEO"
   },
   "1409": {
@@ -53,7 +53,7 @@
    "dataset_id": "236422",
    "dataset_pid": "doi:10.34894/9KCFB6",
    "first_observed": "2026-12-08",
-   "last_observed": "2026-12-11",
+   "last_observed": "2026-12-12",
    "unit": "FSW"
   },
   "236427": {
@@ -61,7 +61,7 @@
    "dataset_id": "236422",
    "dataset_pid": "doi:10.34894/9KCFB6",
    "first_observed": "2026-12-08",
-   "last_observed": "2026-12-11",
+   "last_observed": "2026-12-12",
    "unit": "FSW"
   },
   "2426": {
@@ -69,7 +69,7 @@
    "dataset_id": "494",
    "dataset_pid": "doi:10.34894/QYKM2P",
    "first_observed": "2026-12-08",
-   "last_observed": "2026-12-11",
+   "last_observed": "2026-12-12",
    "unit": "FSW"
   },
   "2434": {
@@ -77,7 +77,7 @@
    "dataset_id": "494",
    "dataset_pid": "doi:10.34894/QYKM2P",
    "first_observed": "2026-12-08",
-   "last_observed": "2026-12-11",
+   "last_observed": "2026-12-12",
    "unit": "FSW"
   },
   "2435": {
@@ -85,7 +85,7 @@
    "dataset_id": "494",
    "dataset_pid": "doi:10.34894/QYKM2P",
    "first_observed": "2026-12-08",
-   "last_observed": "2026-12-11",
+   "last_observed": "2026-12-12",
    "unit": "FSW"
   },
   "320108": {
@@ -93,7 +93,7 @@
    "dataset_id": "320107",
    "dataset_pid": "doi:10.34894/GTV2RN",
    "first_observed": "2026-12-08",
-   "last_observed": "2026-12-11",
+   "last_observed": "2026-12-12",
    "unit": "GW"
   },
   "357042": {
@@ -101,7 +101,7 @@
    "dataset_id": "357035",
    "dataset_pid": "doi:10.34894/ILDZ9Q",
    "first_observed": "2026-12-08",
-   "last_observed": "2026-12-11",
+   "last_observed": "2026-12-12",
    "unit": "REBO"
   },
   "362083": {
@@ -109,7 +109,7 @@
    "dataset_id": "297876",
    "dataset_pid": "doi:10.34894/H1QRP6",
    "first_observed": "2026-12-08",
-   "last_observed": "2026-12-11",
+   "last_observed": "2026-12-12",
    "unit": "FSW"
   },
   "383752": {
@@ -117,7 +117,7 @@
    "dataset_id": "383748",
    "dataset_pid": "doi:10.34894/9YT5BK",
    "first_observed": "2026-12-08",
-   "last_observed": "2026-12-11",
+   "last_observed": "2026-12-12",
    "unit": "BETA"
   },
   "385737": {
@@ -125,7 +125,7 @@
    "dataset_id": "385586",
    "dataset_pid": "doi:10.34894/OEPNXV",
    "first_observed": "2026-12-08",
-   "last_observed": "2026-12-11",
+   "last_observed": "2026-12-12",
    "unit": "FSW"
   },
   "40634": {
@@ -133,7 +133,7 @@
    "dataset_id": "40315",
    "dataset_pid": "doi:10.34894/C5SRAZ",
    "first_observed": "2026-12-08",
-   "last_observed": "2026-12-11",
+   "last_observed": "2026-12-12",
    "unit": "FSW"
   },
   "40668": {
@@ -141,7 +141,7 @@
    "dataset_id": "40315",
    "dataset_pid": "doi:10.34894/C5SRAZ",
    "first_observed": "2026-12-08",
-   "last_observed": "2026-12-11",
+   "last_observed": "2026-12-12",
    "unit": "FSW"
   },
   "40687": {
@@ -149,7 +149,7 @@
    "dataset_id": "40315",
    "dataset_pid": "doi:10.34894/C5SRAZ",
    "first_observed": "2026-12-08",
-   "last_observed": "2026-12-11",
+   "last_observed": "2026-12-12",
    "unit": "FSW"
   },
   "40691": {
@@ -157,7 +157,7 @@
    "dataset_id": "40366",
    "dataset_pid": "doi:10.34894/YIOF09",
    "first_observed": "2026-12-08",
-   "last_observed": "2026-12-11",
+   "last_observed": "2026-12-12",
    "unit": "FSW"
   },
   "40701": {
@@ -165,7 +165,7 @@
    "dataset_id": "40366",
    "dataset_pid": "doi:10.34894/YIOF09",
    "first_observed": "2026-12-08",
-   "last_observed": "2026-12-11",
+   "last_observed": "2026-12-12",
    "unit": "FSW"
   },
   "40705": {
@@ -173,7 +173,7 @@
    "dataset_id": "40366",
    "dataset_pid": "doi:10.34894/YIOF09",
    "first_observed": "2026-12-08",
-   "last_observed": "2026-12-11",
+   "last_observed": "2026-12-12",
    "unit": "FSW"
   },
   "40717": {
@@ -181,7 +181,7 @@
    "dataset_id": "40366",
    "dataset_pid": "doi:10.34894/YIOF09",
    "first_observed": "2026-12-08",
-   "last_observed": "2026-12-11",
+   "last_observed": "2026-12-12",
    "unit": "FSW"
   },
   "40731": {
@@ -189,7 +189,7 @@
    "dataset_id": "40366",
    "dataset_pid": "doi:10.34894/YIOF09",
    "first_observed": "2026-12-08",
-   "last_observed": "2026-12-11",
+   "last_observed": "2026-12-12",
    "unit": "FSW"
   },
   "40755": {
@@ -197,7 +197,7 @@
    "dataset_id": "40534",
    "dataset_pid": "doi:10.34894/WRUQOG",
    "first_observed": "2026-12-08",
-   "last_observed": "2026-12-11",
+   "last_observed": "2026-12-12",
    "unit": "FSW"
   },
   "40775": {
@@ -205,7 +205,7 @@
    "dataset_id": "40534",
    "dataset_pid": "doi:10.34894/WRUQOG",
    "first_observed": "2026-12-08",
-   "last_observed": "2026-12-11",
+   "last_observed": "2026-12-12",
    "unit": "FSW"
   },
   "40796": {
@@ -213,7 +213,7 @@
    "dataset_id": "40534",
    "dataset_pid": "doi:10.34894/WRUQOG",
    "first_observed": "2026-12-08",
-   "last_observed": "2026-12-11",
+   "last_observed": "2026-12-12",
    "unit": "FSW"
   },
   "40801": {
@@ -221,7 +221,7 @@
    "dataset_id": "40534",
    "dataset_pid": "doi:10.34894/WRUQOG",
    "first_observed": "2026-12-08",
-   "last_observed": "2026-12-11",
+   "last_observed": "2026-12-12",
    "unit": "FSW"
   },
   "40804": {
@@ -229,7 +229,7 @@
    "dataset_id": "40534",
    "dataset_pid": "doi:10.34894/WRUQOG",
    "first_observed": "2026-12-08",
-   "last_observed": "2026-12-11",
+   "last_observed": "2026-12-12",
    "unit": "FSW"
   },
   "40808": {
@@ -237,7 +237,7 @@
    "dataset_id": "40534",
    "dataset_pid": "doi:10.34894/WRUQOG",
    "first_observed": "2026-12-08",
-   "last_observed": "2026-12-11",
+   "last_observed": "2026-12-12",
    "unit": "FSW"
   },
   "40811": {
@@ -245,7 +245,7 @@
    "dataset_id": "40534",
    "dataset_pid": "doi:10.34894/WRUQOG",
    "first_observed": "2026-12-08",
-   "last_observed": "2026-12-11",
+   "last_observed": "2026-12-12",
    "unit": "FSW"
   },
   "482917": {
@@ -253,7 +253,7 @@
    "dataset_id": "482913",
    "dataset_pid": "doi:10.34894/P6GVXO",
    "first_observed": "2026-12-08",
-   "last_observed": "2026-12-11",
+   "last_observed": "2026-12-12",
    "unit": "BETA"
   },
   "482920": {
@@ -261,7 +261,7 @@
    "dataset_id": "482913",
    "dataset_pid": "doi:10.34894/P6GVXO",
    "first_observed": "2026-12-08",
-   "last_observed": "2026-12-11",
+   "last_observed": "2026-12-12",
    "unit": "BETA"
   },
   "5760": {
@@ -269,7 +269,7 @@
    "dataset_id": "5759",
    "dataset_pid": "doi:10.34894/JJMSPX",
    "first_observed": "2026-12-08",
-   "last_observed": "2026-12-11",
+   "last_observed": "2026-12-12",
    "unit": "GW"
   },
   "5761": {
@@ -277,7 +277,7 @@
    "dataset_id": "5758",
    "dataset_pid": "doi:10.34894/HBMUKO",
    "first_observed": "2026-12-08",
-   "last_observed": "2026-12-11",
+   "last_observed": "2026-12-12",
    "unit": "GW"
   },
   "5762": {
@@ -285,7 +285,7 @@
    "dataset_id": "5758",
    "dataset_pid": "doi:10.34894/HBMUKO",
    "first_observed": "2026-12-08",
-   "last_observed": "2026-12-11",
+   "last_observed": "2026-12-12",
    "unit": "GW"
   },
   "638838": {
@@ -293,7 +293,7 @@
    "dataset_id": "616783",
    "dataset_pid": "doi:10.34894/FGU82Z",
    "first_observed": "2026-12-08",
-   "last_observed": "2026-12-11",
+   "last_observed": "2026-12-12",
    "unit": "BETA"
   },
   "638839": {
@@ -301,7 +301,7 @@
    "dataset_id": "616783",
    "dataset_pid": "doi:10.34894/FGU82Z",
    "first_observed": "2026-12-08",
-   "last_observed": "2026-12-11",
+   "last_observed": "2026-12-12",
    "unit": "BETA"
   },
   "638840": {
@@ -309,7 +309,7 @@
    "dataset_id": "616783",
    "dataset_pid": "doi:10.34894/FGU82Z",
    "first_observed": "2026-12-08",
-   "last_observed": "2026-12-11",
+   "last_observed": "2026-12-12",
    "unit": "BETA"
   },
   "638841": {
@@ -317,7 +317,7 @@
    "dataset_id": "616783",
    "dataset_pid": "doi:10.34894/FGU82Z",
    "first_observed": "2026-12-08",
-   "last_observed": "2026-12-11",
+   "last_observed": "2026-12-12",
    "unit": "BETA"
   },
   "638842": {
@@ -325,7 +325,7 @@
    "dataset_id": "616783",
    "dataset_pid": "doi:10.34894/FGU82Z",
    "first_observed": "2026-12-08",
-   "last_observed": "2026-12-11",
+   "last_observed": "2026-12-12",
    "unit": "BETA"
   },
   "638843": {
@@ -333,7 +333,7 @@
    "dataset_id": "616783",
    "dataset_pid": "doi:10.34894/FGU82Z",
    "first_observed": "2026-12-08",
-   "last_observed": "2026-12-11",
+   "last_observed": "2026-12-12",
    "unit": "BETA"
   },
   "638844": {
@@ -341,7 +341,7 @@
    "dataset_id": "616783",
    "dataset_pid": "doi:10.34894/FGU82Z",
    "first_observed": "2026-12-08",
-   "last_observed": "2026-12-11",
+   "last_observed": "2026-12-12",
    "unit": "BETA"
   },
   "638845": {
@@ -349,7 +349,7 @@
    "dataset_id": "616783",
    "dataset_pid": "doi:10.34894/FGU82Z",
    "first_observed": "2026-12-08",
-   "last_observed": "2026-12-11",
+   "last_observed": "2026-12-12",
    "unit": "BETA"
   },
   "638846": {
@@ -357,7 +357,7 @@
    "dataset_id": "616783",
    "dataset_pid": "doi:10.34894/FGU82Z",
    "first_observed": "2026-12-08",
-   "last_observed": "2026-12-11",
+   "last_observed": "2026-12-12",
    "unit": "BETA"
   },
   "638847": {
@@ -365,7 +365,7 @@
    "dataset_id": "616783",
    "dataset_pid": "doi:10.34894/FGU82Z",
    "first_observed": "2026-12-08",
-   "last_observed": "2026-12-11",
+   "last_observed": "2026-12-12",
    "unit": "BETA"
   },
   "638848": {
@@ -373,7 +373,7 @@
    "dataset_id": "616783",
    "dataset_pid": "doi:10.34894/FGU82Z",
    "first_observed": "2026-12-08",
-   "last_observed": "2026-12-11",
+   "last_observed": "2026-12-12",
    "unit": "BETA"
   },
   "638849": {
@@ -381,7 +381,7 @@
    "dataset_id": "616783",
    "dataset_pid": "doi:10.34894/FGU82Z",
    "first_observed": "2026-12-08",
-   "last_observed": "2026-12-11",
+   "last_observed": "2026-12-12",
    "unit": "BETA"
   },
   "638850": {
@@ -389,7 +389,7 @@
    "dataset_id": "616783",
    "dataset_pid": "doi:10.34894/FGU82Z",
    "first_observed": "2026-12-08",
-   "last_observed": "2026-12-11",
+   "last_observed": "2026-12-12",
    "unit": "BETA"
   },
   "638851": {
@@ -397,7 +397,7 @@
    "dataset_id": "616783",
    "dataset_pid": "doi:10.34894/FGU82Z",
    "first_observed": "2026-12-08",
-   "last_observed": "2026-12-11",
+   "last_observed": "2026-12-12",
    "unit": "BETA"
   },
   "638852": {
@@ -405,7 +405,7 @@
    "dataset_id": "616783",
    "dataset_pid": "doi:10.34894/FGU82Z",
    "first_observed": "2026-12-08",
-   "last_observed": "2026-12-11",
+   "last_observed": "2026-12-12",
    "unit": "BETA"
   },
   "638853": {
@@ -413,7 +413,7 @@
    "dataset_id": "616783",
    "dataset_pid": "doi:10.34894/FGU82Z",
    "first_observed": "2026-12-08",
-   "last_observed": "2026-12-11",
+   "last_observed": "2026-12-12",
    "unit": "BETA"
   },
   "638854": {
@@ -421,7 +421,7 @@
    "dataset_id": "616783",
    "dataset_pid": "doi:10.34894/FGU82Z",
    "first_observed": "2026-12-08",
-   "last_observed": "2026-12-11",
+   "last_observed": "2026-12-12",
    "unit": "BETA"
   },
   "638855": {
@@ -429,7 +429,7 @@
    "dataset_id": "616783",
    "dataset_pid": "doi:10.34894/FGU82Z",
    "first_observed": "2026-12-08",
-   "last_observed": "2026-12-11",
+   "last_observed": "2026-12-12",
    "unit": "BETA"
   },
   "655873": {
@@ -549,7 +549,7 @@
    "dataset_id": "691718",
    "dataset_pid": "doi:10.34894/RXN522",
    "first_observed": "2026-12-08",
-   "last_observed": "2026-12-11",
+   "last_observed": "2026-12-12",
    "unit": "FSW"
   },
   "691825": {
@@ -557,7 +557,7 @@
    "dataset_id": "691718",
    "dataset_pid": "doi:10.34894/RXN522",
    "first_observed": "2026-12-08",
-   "last_observed": "2026-12-11",
+   "last_observed": "2026-12-12",
    "unit": "FSW"
   },
   "692202": {
@@ -589,7 +589,7 @@
    "dataset_id": "4133",
    "dataset_pid": "doi:10.34894/4FUM3P",
    "first_observed": "2026-12-08",
-   "last_observed": "2026-12-11",
+   "last_observed": "2026-12-12",
    "unit": "FSW"
   },
   "842": {
@@ -597,7 +597,7 @@
    "dataset_id": "4133",
    "dataset_pid": "doi:10.34894/4FUM3P",
    "first_observed": "2026-12-08",
-   "last_observed": "2026-12-11",
+   "last_observed": "2026-12-12",
    "unit": "FSW"
   },
   "843": {
@@ -605,38 +605,39 @@
    "dataset_id": "4133",
    "dataset_pid": "doi:10.34894/4FUM3P",
    "first_observed": "2026-12-08",
-   "last_observed": "2026-12-11",
+   "last_observed": "2026-12-12",
    "unit": "FSW"
   }
  },
  "forbidden": {
-  "1409": "2026-12-11",
-  "1410": "2026-12-11",
-  "1411": "2026-12-11",
-  "655873": "2026-12-11",
-  "655876": "2026-12-11",
-  "655878": "2026-12-11",
-  "655884": "2026-12-11",
-  "655888": "2026-12-11",
-  "655889": "2026-12-11",
-  "655892": "2026-12-11",
-  "655893": "2026-12-11",
-  "655899": "2026-12-11",
-  "655904": "2026-12-11",
-  "662661": "2026-12-11",
-  "663185": "2026-12-11",
-  "663189": "2026-12-11",
-  "673708": "2026-12-11",
-  "692202": "2026-12-11",
-  "692203": "2026-12-11",
-  "692205": "2026-12-11"
+  "1409": "2026-12-12",
+  "1410": "2026-12-12",
+  "1411": "2026-12-12",
+  "655873": "2026-12-12",
+  "655876": "2026-12-12",
+  "655878": "2026-12-12",
+  "655884": "2026-12-12",
+  "655888": "2026-12-12",
+  "655889": "2026-12-12",
+  "655892": "2026-12-12",
+  "655893": "2026-12-12",
+  "655899": "2026-12-12",
+  "655904": "2026-12-12",
+  "662661": "2026-12-12",
+  "663185": "2026-12-12",
+  "663189": "2026-12-12",
+  "673708": "2026-12-12",
+  "692202": "2026-12-12",
+  "692203": "2026-12-12",
+  "692205": "2026-12-12"
  },
  "requests": {},
  "runs": [
   "2026-12-08",
   "2026-12-09",
   "2026-12-10",
-  "2026-12-11"
+  "2026-12-11",
+  "2026-12-12"
  ],
  "started": "2026-12-08",
  "version": 1
